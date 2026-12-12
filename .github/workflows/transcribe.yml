@@ -9,7 +9,7 @@ on:
         default: true
         type: boolean
   schedule:
-    - cron: "20 */6 * * *"
+    - cron: "47 2-23/8 * * *"
 
 permissions:
   contents: write
